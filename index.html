@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>For Melli ice cream AS ♡</title>
+<style>
+:root{--pink:#f4a8c5;--deep:#b94f7c;--pale:#fff0f5;--white:#fffdfd;--ink:#583b49}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(180deg,#fff8fb,#ffeaf2 55%,#fff9fc);overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 20px;position:relative;isolation:isolate}
+.glow{position:absolute;width:260px;height:260px;border-radius:50%;background:#ffd3e4;filter:blur(65px);opacity:.7;z-index:-1;top:15%;left:calc(50% - 130px)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#b85b80}
+h1{font-size:clamp(42px,12vw,76px);line-height:1.04;margin:18px 0 12px;font-weight:normal;color:#a94470}
+h1 span{display:block;font-style:italic;color:#d77fa3}
+.subtitle{font:14px/1.8 Arial,sans-serif;max-width:320px;color:#805d6c}
+.btn{border:0;border-radius:999px;background:#c75d89;color:white;padding:14px 22px;box-shadow:0 8px 24px #c75d8933;margin-top:20px}
+.btn.secondary{background:white;color:#a94470;border:1px solid #f0c1d3;box-shadow:none}
+.scroll{margin-top:30px;font:11px Arial,sans-serif;letter-spacing:.12em;color:#a47789}
+section{padding:62px 18px;max-width:760px;margin:auto;text-align:center}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#bc6487}
+h2{font-size:clamp(28px,7vw,42px);font-weight:normal;margin:12px 0 18px;color:#a94470}
+.card{background:#ffffffc9;border:1px solid #f5d3e0;border-radius:24px;padding:24px 20px;box-shadow:0 12px 36px #9b42650d}
+.letter{font-size:18px;line-height:1.9;white-space:pre-line}
+.sign{font-style:italic;color:#b94f7c;margin-top:20px}
+.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:24px}
+.timebox{background:#fff;border:1px solid #f4d0de;border-radius:16px;padding:14px 4px}
+.timebox strong{display:block;font:clamp(22px,6vw,32px) Arial,sans-serif;color:#b94f7c}
+.timebox small{font:10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#986c7d}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.photo{border-radius:18px;overflow:hidden;min-height:150px;background:linear-gradient(135deg,#ffe3ed,#fff8fb);border:1px dashed #e7a9c2;display:flex;align-items:center;justify-content:center;position:relative}
+.photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.photo label{font:12px Arial,sans-serif;color:#a44c72;padding:18px;z-index:1}
+.photo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2}
+.caption{font:12px Arial,sans-serif;color:#97697b;margin-top:12px}
+.music-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.note{font:13px/1.8 Arial,sans-serif;color:#805d6c}
+footer{text-align:center;padding:35px 18px 48px;font-size:14px;color:#a45b7b}
+.heart{color:#cf6e97}
+.spark{position:fixed;top:-20px;z-index:10;pointer-events:none;animation:fall linear forwards;opacity:.9}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:.15}}
+.firework{position:fixed;pointer-events:none;z-index:20;width:5px;height:5px;border-radius:50%;box-shadow:0 -35px #ef8fb4,25px -25px #f8c1d5,35px 0 #d879a1,25px 25px #ef8fb4,0 35px #f8c1d5,-25px 25px #d879a1,-35px 0 #ef8fb4,-25px -25px #f8c1d5;animation:pop .9s ease-out forwards}
+@keyframes pop{from{transform:scale(.1);opacity:1}to{transform:scale(1.5);opacity:0}}
+.hidden{display:none!important}
+@media(min-width:600px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.photo{min-height:220px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="eyebrow">A little surprise, just for you</div>
+  <h1>Happy New Year,<span>Melli ice cream AS ♡</span></h1>
+  <p class="subtitle">A new year, a thousand little wishes, and one very special person on my mind.</p>
+  <button class="btn" id="openBtn">Open your surprise ✨</button>
+  <div class="scroll">MADE WITH LOVE · JUST FOR YOU</div>
+</header>
+
+<main id="surprise" class="hidden">
+  <section>
+    <div class="kicker">A letter from my heart</div>
+    <h2>For my Melli ice cream AS</h2>
+    <div class="card">
+      <div class="letter">My Melli ice cream AS,
+
+As this new year begins, I just want you to know how special you are to me. You make ordinary moments feel meaningful, and even a small memory with you becomes something I want to keep forever.
+
+I hope this year brings you peace, happiness, good health, and countless reasons to smile. No website or words could say everything I feel, but I made this little corner of the internet just to remind you that you matter so much to me.
+
+Here's to more memories, more laughter, and a year full of beautiful moments. 🤍</div>
+      <div class="sign">Always wishing the best for you ♡</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Until midnight</div>
+    <h2>Our New Year countdown</h2>
+    <p class="note" id="countLabel">Counting down to 1 January 2027 · Pakistan time</p>
+    <div class="timer" aria-live="polite">
+      <div class="timebox"><strong id="days">00</strong><small>Days</small></div>
+      <div class="timebox"><strong id="hours">00</strong><small>Hours</small></div>
+      <div class="timebox"><strong id="minutes">00</strong><small>Minutes</small></div>
+      <div class="timebox"><strong id="seconds">00</strong><small>Seconds</small></div>
+    </div>
+    <button class="btn" id="fireBtn">Make a little wish ✨</button>
+  </section>
+
+  <section>
+    <div class="kicker">Little moments, forever</div>
+    <h2>Our memories</h2>
+    <p class="note">Tap each frame to add a photo from your phone. Photos stay in this page on your device; to show them to Melli ice cream AS, add the photos before publishing.</p>
+    <div class="gallery">
+      <div class="photo"><label>＋ Add memory 1</label><input type="file" accept="image/*" aria-label="Add memory photo 1"><img class="hidden" alt="Our memory 1"></div>
+      <div class="photo"><label>＋ Add memory 2</label><input type="file" accept="image/*" aria-label="Add memory photo 2"><img class="hidden" alt="Our memory 2"></div>
+      <div class="photo"><label>＋ Add memory 3</label><input type="file" accept="image/*" aria-label="Add memory photo 3"><img class="hidden" alt="Our memory 3"></div>
+      <div class="photo"><label>＋ Add memory 4</label><input type="file" accept="image/*" aria-label="Add memory photo 4"><img class="hidden" alt="Our memory 4"></div>
+    </div>
+    <div class="caption">Every little moment has a place here 🤍</div>
+  </section>
+
+  <section>
+    <div class="kicker">Press play</div>
+    <h2>A little melody</h2>
+    <div class="card">
+      <div class="music-row">
+        <button class="btn" id="musicBtn">▶ Play soft music</button>
+        <button class="btn secondary" id="stopBtn">Stop</button>
+      </div>
+      <p class="note">A gentle original tune made by this page. Your phone may require one tap before sound can play.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <div class="kicker">One last thing</div>
+      <h2>May your year feel like sunshine</h2>
+      <p class="note">Whatever this year brings, I hope it gives you more calm days, more reasons to laugh, and memories that make you smile long after they're over.</p>
+      <button class="btn" id="finalBtn">Celebrate with fireworks 🎆</button>
+    </div>
+  </section>
+</main>
+<footer>Made with care for Melli ice cream AS <span class="heart">♡</span><br><small>Pink skies, little wishes, new beginnings.</small></footer>
+
+<script>
+const openBtn=document.getElementById('openBtn');
+openBtn.addEventListener('click',()=>{
+  document.getElementById('surprise').classList.remove('hidden');
+  openBtn.textContent='Your surprise is open ♡';
+  document.getElementById('surprise').scrollIntoView({behavior:'smooth'});
+  confetti(28);
+});
+function nextNewYear(){
+  const now=new Date();
+  const year=now.getFullYear()+(now.getMonth()===0&&now.getDate()===1&&now.getHours()<0?0:1);
+  // Pakistan Standard Time is UTC+05:00.
+  return new Date(`${year}-01-01T00:00:00+05:00`);
+}
+function updateTimer(){
+  const now=Date.now(), target=nextNewYear(), diff=Math.max(0,target-now);
+  const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
+  Object.entries(vals).forEach(([id,val])=>document.getElementById(id).textContent=String(val).padStart(2,'0'));
+  document.getElementById('countLabel').textContent=diff===0?'Happy New Year! Counting down to next New Year · Pakistan time':`Counting down to 1 January ${target.getFullYear()} · Pakistan time`;
+}
+updateTimer();setInterval(updateTimer,1000);
+function confetti(n=18){
+  const chars=['✦','✧','♡','✿','⋆'];
+  for(let i=0;i<n;i++){
+    const el=document.createElement('span');el.className='spark';el.textContent=chars[Math.floor(Math.random()*chars.length)];
+    el.style.left=Math.random()*100+'vw';el.style.color=['#d66c98','#f0a8c4','#bd7195','#f5c2d6'][i%4];
+    el.style.fontSize=(12+Math.random()*16)+'px';el.style.animationDuration=(2.5+Math.random()*3)+'s';
+    document.body.appendChild(el);setTimeout(()=>el.remove(),6000);
+  }
+}
+function fireworks(){
+  for(let i=0;i<7;i++){setTimeout(()=>{
+    const f=document.createElement('span');f.className='firework';
+    f.style.left=(12+Math.random()*76)+'vw';f.style.top=(15+Math.random()*55)+'vh';
+    document.body.appendChild(f);setTimeout(()=>f.remove(),1000);
+  },i*170)}
+  confetti(35);
+}
+document.getElementById('fireBtn').addEventListener('click',fireworks);
+document.getElementById('finalBtn').addEventListener('click',fireworks);
+document.querySelectorAll('.photo input').forEach(input=>input.addEventListener('change',()=>{
+  const file=input.files&&input.files[0];if(!file)return;
+  const img=input.parentElement.querySelector('img');const label=input.parentElement.querySelector('label');
+  const reader=new FileReader();reader.onload=()=>{img.src=reader.result;img.classList.remove('hidden');label.classList.add('hidden')};reader.readAsDataURL(file);
+}));
+let audioCtx=null,oscillators=[],musicTimer=null,playing=false;
+function stopMusic(){
+  if(musicTimer){clearInterval(musicTimer);musicTimer=null}
+  oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];playing=false;
+  document.getElementById('musicBtn').textContent='▶ Play soft music';
+}
+function playNote(freq,duration,when,volume=.035){
+  const ctx=audioCtx;const osc=ctx.createOscillator();const gain=ctx.createGain();
+  osc.type='sine';osc.frequency.setValueAtTime(freq,when);
+  gain.gain.setValueAtTime(.0001,when);gain.gain.exponentialRampToValueAtTime(volume,when+.06);gain.gain.exponentialRampToValueAtTime(.0001,when+duration);
+  osc.connect(gain);gain.connect(ctx.destination);osc.start(when);osc.stop(when+duration+.03);oscillators.push(osc);
+}
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+  if(playing){stopMusic();return}
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC){alert('Music is not supported in this browser.');return}
+  audioCtx=audioCtx||new AC();await audioCtx.resume();playing=true;
+  document.getElementById('musicBtn').textContent='Ⅱ Pause music';
+  const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5];
+  let step=0;
+  const playPhrase=()=>{if(!playing)return;const now=audioCtx.currentTime;playNote(notes[step%notes.length],.48,now);if(step%4===0)playNote(notes[step%notes.length]/2,.65,now,.018);step++};
+  playPhrase();musicTimer=setInterval(playPhrase,520);
+});
+document.getElementById('stopBtn').addEventListener('click',stopMusic);
+</script>
+</body>
+</html>
